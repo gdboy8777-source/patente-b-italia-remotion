@@ -1,0 +1,42 @@
+{
+  "name": "patente-b-italia",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "ocr": "node scripts/01-ocr-source.mjs",
+    "parse": "node scripts/02-parse-ocr.mjs",
+    "render:pages": "node scripts/03-render.mjs pages 1 240",
+    "render:cover": "node scripts/03-render.mjs cover 8",
+    "render:guide": "node scripts/03-render.mjs guide",
+    "impose": "node scripts/04-impose.mjs",
+    "qa": "node scripts/05-qa.mjs",
+    "registers": "tsx scripts/06-registers.ts",
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "build": "npm run render:pages && npm run render:cover && npm run render:guide && npm run impose && npm run qa && npm run registers"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/noto-sans": "^5.3.1",
+    "@fontsource/noto-sans-bengali": "^5.3.1",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@remotion/bundler": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/renderer": "^4.0.549",
+    "@types/react": "^19.3.3",
+    "mupdf": "^1.28.6",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "sharp": "^0.35.6",
+    "tesseract.js": "^7.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "type": "module"
+}

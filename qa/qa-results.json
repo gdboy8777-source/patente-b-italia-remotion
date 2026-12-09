@@ -1,0 +1,95 @@
+{
+ "checks": [
+  {
+   "name": "Reading-order PDF has exactly 240 pages",
+   "pass": true,
+   "detail": "240"
+  },
+  {
+   "name": "Every reading-order page is 105 x 148.5 mm (297.64 x 420.94 pt)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Printed folio on PDF page k equals k for all 240 pages (read back from PDF text)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "No duplicate / missing page numbers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "All fonts in reading-order PDF are embedded",
+   "pass": true,
+   "detail": "1438/1438 font descriptors embed a font file"
+  },
+  {
+   "name": "No missing glyphs for any character used in page text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "No clipped/overflowing page text after automatic layout fitting",
+   "pass": true,
+   "detail": "overflow pages: none"
+  },
+  {
+   "name": "A4 duplex PDF has exactly 60 pages (30 sheets x 2 sides)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Every A4 page is 210 x 297 mm",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A4 duplex: folios read back from the PDF at each quadrant match the locked mapping on all 60 sides",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Physical reading sequence (60 four-page sections stacked in order) is exactly 1..240",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Sheet 1 test: FRONT 4|1 over 8|5, BACK 2|3 over 6|7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Sheet 2 test: sections 9-12 and 13-16",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "No automatic N-up / booklet imposition needed (each A4 side holds exactly 4 pre-placed pages)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Cover PDF exists (1 page, back+spine+front)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "warnings": [
+  "Illustration reduced on 3 pages (1,2,113) and dropped on 0 pages () to avoid shrinking text.",
+  "Bengali body text was recovered by OCR of the supplied PDF (its Unicode text layer is corrupted). Every page is flagged for human proofreading in PAGE_CONTENT_INDEX.csv.",
+  "Physical print / cut / fold / sewing test has NOT been performed. Print readiness is NOT claimed.",
+  "Sign artwork is vector-drawn and must be verified against DPR 495/1992 figures before print (see SIGN_REFERENCE_REGISTER.csv)."
+ ],
+ "layout": {
+  "total": 240,
+  "reduced": [
+   1,
+   2,
+   113
+  ],
+  "dropped": [],
+  "overflow": []
+ }
+}

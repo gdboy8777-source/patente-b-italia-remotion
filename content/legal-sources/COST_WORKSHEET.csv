@@ -1,0 +1,7 @@
+item,unit,qtyPerCopy,unitCost,note
+"A4 sheets (30 per copy)","sheet","30","","fill in paper price; paper caliper must be measured"
+"Duplex colour print (60 sides)","side","60","","cream page background is light; avoid full-bleed flood colour"
+"Thread / sewing (60 sections)","section","60","",""
+"Cover stock + print","copy","1","","spine width unmeasured"
+"Binding labour / glue / lining","copy","1","",""
+"Total per copy","","","=SUM","costs intentionally blank - not invented"
